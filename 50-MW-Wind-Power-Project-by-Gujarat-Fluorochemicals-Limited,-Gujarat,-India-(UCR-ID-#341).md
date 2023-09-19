@@ -12,7 +12,7 @@ Projects consists of 25 WTGs of 2.0 MW each. The entire Engineering, Procurement
 (EPC) are provided by Inox Wind Ltd & Operations and Maintenance (O&M) services are provided by
 Inox Green Energy Service Ltd.
 
-[![](https://www.inoxgfl.com/images/logo.png)](https://www.inoxgfl.com/images/logo.png)
+![](https://www.inoxgfl.com/images/devansh.jpg)
 
 
 The generated electricity from the WTGs is grid connected wind power project located in various
