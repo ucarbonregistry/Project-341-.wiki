@@ -1,5 +1,7 @@
 Welcome to the Project-341- wiki!
 
+![](https://bl-i.thgim.com/public/news/yudi83/article66933266.ece/alternates/LANDSCAPE_1200/inox%20wind.jpg)
+
 The wind farm is owned by Gujarat Fluorochemicals Limited., (GFL- Project Proponent or PP), which is
 a subsidiary of Inox Wind Ltd (IWL) and Inox Green Energy Service Ltd (IGESL)., which is a part of
 InoxGFL Group. The InoxGFL Group is an Indian conglomerate with a legacy of more than 90 years. The
@@ -10,7 +12,8 @@ Projects consists of 25 WTGs of 2.0 MW each. The entire Engineering, Procurement
 (EPC) are provided by Inox Wind Ltd & Operations and Maintenance (O&M) services are provided by
 Inox Green Energy Service Ltd.
 
-![](https://www.inoxgfl.com/images/logo.png)
+[![](https://www.inoxgfl.com/images/logo.png)](https://www.inoxgfl.com/images/logo.png)
+
 
 The generated electricity from the WTGs is grid connected wind power project located in various
 village of Surender Nagar & Rajkot District in the state of Gujarat (India). The purpose of this plant
